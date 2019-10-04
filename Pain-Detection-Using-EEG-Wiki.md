@@ -13,6 +13,7 @@ The purpose of this wiki is to documents the general information we need for the
 * Phase Locking Value
 * Amplitude Envelope Correlation
 * Peak Alpha Frequency
+* Relative/Absolute Power Spectra (Theta, Alpha & Beta) 
 * Local Clustering Coefficient
 * Degree
 * Global Clustering Coefficient
